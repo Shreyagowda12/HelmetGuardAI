@@ -1,0 +1,67 @@
+{
+  "test": {
+    "n": 82,
+    "accuracy": 0.8536585365853658,
+    "balanced_accuracy": 0.8423076923076923,
+    "recall_bare_helmet": [
+      0.8846153846153846,
+      0.8
+    ],
+    "matrix_actual_rows_bare_helmet": [
+      [
+        46,
+        6
+      ],
+      [
+        6,
+        24
+      ]
+    ]
+  },
+  "validation": {
+    "n": 80,
+    "accuracy": 0.9,
+    "balanced_accuracy": 0.8619499568593616,
+    "recall_bare_helmet": [
+      0.9344262295081968,
+      0.7894736842105263
+    ],
+    "matrix_actual_rows_bare_helmet": [
+      [
+        57,
+        4
+      ],
+      [
+        4,
+        15
+      ]
+    ]
+  },
+  "train": {
+    "n": 373,
+    "accuracy": 0.9839142091152815,
+    "balanced_accuracy": 0.985792094615624,
+    "recall_bare_helmet": [
+      0.9789915966386554,
+      0.9925925925925926
+    ],
+    "matrix_actual_rows_bare_helmet": [
+      [
+        233,
+        5
+      ],
+      [
+        1,
+        134
+      ]
+    ]
+  },
+  "images": {
+    "test": 48,
+    "validation": 48,
+    "train": 192
+  },
+  "source": "https://doi.org/10.17632/j82bnw7gsr.1",
+  "mirror_revision": "ffda2bb050e85edbde4c00d35d9096b11e9c6284",
+  "scope": "Binary presence on annotated head crops; filename-block splits and approximate deduplication."
+}

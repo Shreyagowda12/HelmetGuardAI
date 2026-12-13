@@ -1,0 +1,116 @@
+{
+  "by_test_style": {
+    "Full-Face": {
+      "training_styles": [
+        "Modular",
+        "Off-Road"
+      ],
+      "validation_style": "Half-Face",
+      "selected": "rbf_c1",
+      "validation_accuracy": 0.45703125,
+      "n": 256,
+      "accuracy": 0.5859375,
+      "improper_recall": 0.7265625,
+      "proper_recall": 0.4453125,
+      "matrix_actual_rows_improper_proper": [
+        [
+          93,
+          35
+        ],
+        [
+          71,
+          57
+        ]
+      ]
+    },
+    "Half-Face": {
+      "training_styles": [
+        "Full-Face",
+        "Off-Road"
+      ],
+      "validation_style": "Modular",
+      "selected": "logistic_c1",
+      "validation_accuracy": 0.4375,
+      "n": 256,
+      "accuracy": 0.390625,
+      "improper_recall": 0.4453125,
+      "proper_recall": 0.3359375,
+      "matrix_actual_rows_improper_proper": [
+        [
+          57,
+          71
+        ],
+        [
+          85,
+          43
+        ]
+      ]
+    },
+    "Modular": {
+      "training_styles": [
+        "Full-Face",
+        "Half-Face"
+      ],
+      "validation_style": "Off-Road",
+      "selected": "logistic_c10",
+      "validation_accuracy": 0.5234375,
+      "n": 256,
+      "accuracy": 0.3984375,
+      "improper_recall": 0.1328125,
+      "proper_recall": 0.6640625,
+      "matrix_actual_rows_improper_proper": [
+        [
+          17,
+          111
+        ],
+        [
+          43,
+          85
+        ]
+      ]
+    },
+    "Off-Road": {
+      "training_styles": [
+        "Half-Face",
+        "Modular"
+      ],
+      "validation_style": "Full-Face",
+      "selected": "logistic_c1",
+      "validation_accuracy": 0.43359375,
+      "n": 256,
+      "accuracy": 0.44140625,
+      "improper_recall": 0.328125,
+      "proper_recall": 0.5546875,
+      "matrix_actual_rows_improper_proper": [
+        [
+          42,
+          86
+        ],
+        [
+          57,
+          71
+        ]
+      ]
+    }
+  },
+  "out_of_fold": {
+    "n": 1024,
+    "accuracy": 0.4541015625,
+    "improper_recall": 0.408203125,
+    "proper_recall": 0.5,
+    "matrix_actual_rows_improper_proper": [
+      [
+        209,
+        303
+      ],
+      [
+        256,
+        256
+      ]
+    ]
+  },
+  "refit_family": "logistic_c1",
+  "distinct_folder_image_hashes": 11486,
+  "excluded_ambiguous_hashes": 1,
+  "scope": "Folder labels, exact hash deduplication, held-out helmet styles. Capture sessions and real-world fit are unverified."
+}

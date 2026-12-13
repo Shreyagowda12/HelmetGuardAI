@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/helmet_predictions.db
+data/helmet_predictions.db-shm
+data/helmet_predictions.db-wal
+data/uploads/
+
+# Cached public benchmark image downloads
+training/public_presence/images/
+training/public_presence/annotations.json
+
+# Large model files
+model/helmet-type.onnx
+model/head-status.pt
+model/helmet-context.pth

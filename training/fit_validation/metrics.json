@@ -1,0 +1,63 @@
+{
+  "train": {
+    "n": 256,
+    "accuracy": 1.0,
+    "matrix_actual_rows_improper_proper": [
+      [
+        128,
+        0
+      ],
+      [
+        0,
+        128
+      ]
+    ]
+  },
+  "validation": {
+    "n": 128,
+    "accuracy": 0.53125,
+    "matrix_actual_rows_improper_proper": [
+      [
+        27,
+        37
+      ],
+      [
+        23,
+        41
+      ]
+    ]
+  },
+  "test": {
+    "n": 128,
+    "accuracy": 0.4375,
+    "matrix_actual_rows_improper_proper": [
+      [
+        25,
+        39
+      ],
+      [
+        33,
+        31
+      ]
+    ]
+  },
+  "reference_similarity_threshold": 0.7759975850582123,
+  "external": {
+    "20261126_162058_44cae841_a-smiling-man-wearing-a-helmet-on-a-bike-free-photo.jpeg": {
+      "fit": "IMPROPER",
+      "similarity": 0.7970508337020874
+    },
+    "20261125_180458_34705ea1_helmet.jpg": {
+      "fit": "IMPROPER",
+      "similarity": 0.8179010152816772
+    },
+    "20261125_141844_a6216120_man-motorcycle-helmet-giving-thumbs-260nw-2012834846.webp": {
+      "fit": "IMPROPER",
+      "similarity": 0.7624639272689819
+    },
+    "20261125_134011_fc72ff6d_WhatsApp_Image_2024-03-06_at_19.52.31_876e66f7.jpg": {
+      "fit": "PROPER",
+      "similarity": 0.751814067363739
+    }
+  }
+}

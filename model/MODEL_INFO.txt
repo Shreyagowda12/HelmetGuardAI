@@ -1,0 +1,30 @@
+This folder contains the best.pt file uploaded by the project owner.
+The app loads this exact file from model/best.pt and does not train or overwrite it.
+
+Model file SHA-256:
+64b9c5242680c6d0fd1e084aca5b7e1b27cb1be8878b91f55003e9a34d6e8c36
+
+Note: best.pt is the trained model checkpoint (weights and model metadata), not the full training dataset.
+Keep your original training/validation/test image folders separately for research reproducibility.
+
+Person screening checkpoint
+File: person.pt
+Source: official Ultralytics YOLO11n detection weights (assets release v8.4.0).
+SHA-256: 0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1
+Used to find visible people. Helmet status comes from the separate classifier.
+
+Automatic head status stage
+head-status.pt: JarvanLee/yolov8-helmet-violation-detection, weights/best.pt.
+Source: https://huggingface.co/JarvanLee/yolov8-helmet-violation-detection
+SHA-256: e2b47266106fd575c4a73fcd26926ef1f37a14b38fbedfacf377eba50dd8605c
+helmet-context.pth: torchvision ResNet18 ImageNet-1K weights. Used for close-up crash-helmet recognition where no head box is available.
+Source: https://download.pytorch.org/models/resnet18-f37072fd.pth
+SHA-256: f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec
+
+Bicycle helmet screening
+helmet-type.onnx: Xenova quantized ONNX export of the OpenAI CLIP ViT-B/32 vision encoder.
+Source: https://huggingface.co/Xenova/clip-vit-base-patch32/blob/main/onnx/vision_model_quantized.onnx
+SHA-256: 583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299
+helmet-type-prompts.npy: four normalized mean text embeddings from the corresponding quantized text encoder. Rows describe a bicycle helmet being worn, a motorcycle helmet being worn, a bare head, and an unworn helmet, in that order.
+SHA-256: 1c992df115f417ac346050f04c8ef5483805a1c8a3720d2860a5c30077fcde71
+A centered crop and a padded view must both favor the bicycle prompt group by a cosine similarity margin of at least 0.02.
